@@ -1,0 +1,293 @@
+{
+  "version": "2026.12",
+  "entries": [
+    {
+      "code": "AN",
+      "label": "Andaman and Nicobar Islands",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "AP",
+      "label": "Andhra Pradesh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "AR",
+      "label": "Arunachal Pradesh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "AS",
+      "label": "Assam",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "BR",
+      "label": "Bihar",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "CH",
+      "label": "Chandigarh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "CT",
+      "label": "Chhattisgarh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "DD",
+      "label": "Daman and Diu",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "historical"
+    },
+    {
+      "code": "DL",
+      "label": "Delhi",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "DN",
+      "label": "Dadra and Nagar Haveli",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "historical"
+    },
+    {
+      "code": "GA",
+      "label": "Goa",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "GJ",
+      "label": "Gujarat",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "HP",
+      "label": "Himachal Pradesh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "HR",
+      "label": "Haryana",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "JK",
+      "label": "Jammu and Kashmir",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "JH",
+      "label": "Jharkhand",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "KA",
+      "label": "Karnataka",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "KL",
+      "label": "Kerala",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "LD",
+      "label": "Lakshadweep",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "MP",
+      "label": "Madhya Pradesh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "MH",
+      "label": "Maharashtra",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "MN",
+      "label": "Manipur",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "ML",
+      "label": "Meghalaya",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "MZ",
+      "label": "Mizoram",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "NL",
+      "label": "Nagaland",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "OR",
+      "label": "Odisha",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "historical"
+    },
+    {
+      "code": "PB",
+      "label": "Punjab",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "PY",
+      "label": "Puducherry",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "RJ",
+      "label": "Rajasthan",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "SK",
+      "label": "Sikkim",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "TG",
+      "label": "Telangana",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "TN",
+      "label": "Tamil Nadu",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "TR",
+      "label": "Tripura",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "UP",
+      "label": "Uttar Pradesh",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "UR",
+      "label": "Uttarakhand",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "WB",
+      "label": "West Bengal",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    }
+  ]
+}

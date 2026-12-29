@@ -1,0 +1,30 @@
+{
+  "data": {
+    "companies": [
+      {
+        "cin": "U12345MH2020PTC123456",
+        "company": "Example Private Limited",
+        "knownAs": "Example",
+        "idType": "cin",
+        "companyStatus": "Active",
+        "city": "Example City",
+        "state": "Maharashtra"
+      },
+      {
+        "cin": "AAA-1234",
+        "company": "Example LLP",
+        "knownAs": "Example",
+        "idType": "llpin",
+        "companyStatus": "Active",
+        "city": "Example City",
+        "state": "Maharashtra"
+      }
+    ],
+    "directors": []
+  },
+  "meta": {
+    "companies": 2,
+    "directors": 0,
+    "requestId": "fixture"
+  }
+}

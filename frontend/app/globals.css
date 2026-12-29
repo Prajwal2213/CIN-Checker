@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white font-sans text-ink;
+}
+
+:focus-visible {
+  outline: 3px solid #a860b9;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  @apply sr-only;
+}
+.skip-link:focus {
+  @apply not-sr-only fixed left-4 top-4 z-50 rounded-md bg-white px-4 py-2 text-ink;
+}
+
+button:disabled { cursor: not-allowed; }
+
+.text-link { @apply font-medium text-[#71367f] underline underline-offset-2; }

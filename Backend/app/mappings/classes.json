@@ -1,0 +1,101 @@
+{
+  "version": "2026.12",
+  "entries": [
+    {
+      "code": "PLC",
+      "label": "Public limited company",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "PTC",
+      "label": "Private limited company",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "OPC",
+      "label": "One Person Company",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "NPL",
+      "label": "Not-for-profit company (Section 8, formerly Section 25)",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "FTC",
+      "label": "Subsidiary of a foreign company (private)",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "GOI",
+      "label": "Central government company",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "SGC",
+      "label": "State government company",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "ULL",
+      "label": "Unlimited liability, public",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "ULT",
+      "label": "Unlimited liability, private",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "GAP",
+      "label": "Guarantee and Association, public",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "GAT",
+      "label": "Guarantee and Association, private",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    },
+    {
+      "code": "FLC",
+      "label": "Foreign Company, Public Limited",
+      "accepted": true,
+      "source": "User-provided blueprint, section 3",
+      "review_date": "2026-12-29",
+      "status": "compatibility-only"
+    }
+  ]
+}
