@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cin-llpin-checker
+    runtime: docker
+    dockerfilePath: ./Backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: VERIFICATION_PROVIDER
+        value: filesure
+      - key: FILESURE_API_KEY
+        sync: false

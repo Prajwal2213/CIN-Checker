@@ -18,4 +18,4 @@ CSV export is unavailable, so its end-to-end behavior was not tested. The securi
 
 Build the frontend, activate the backend virtual environment, then set `$env:PLAYWRIGHT_PHASE6='1'` and `$env:PLAYWRIGHT_CHANNEL='chrome'` and run `npm run test:e2e` from `frontend`. The test server uses port 8001.
 
-With a local API running on port 8001, run `python scripts/benchmark_validation.py` from `backend` to repeat the timing. Use `--base-url` to select another local API.
+With a local API running on port 8001, run `python scripts/benchmark_validation.py` from `Backend` to repeat the timing. Use `--base-url` to select another local API.

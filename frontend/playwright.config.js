@@ -11,9 +11,9 @@ export default defineConfig({
     ...(process.env.PLAYWRIGHT_CHANNEL ? { channel: process.env.PLAYWRIGHT_CHANNEL } : {}),
   },
   webServer: {
-    command: phase6 ? 'python -m uvicorn tests.e2e_server:app --app-dir ../backend --host 127.0.0.1 --port 8001' : serveApi ? 'python -m uvicorn app.serve:app --app-dir ../backend --host 127.0.0.1 --port 8000' : 'npm run dev -- --hostname 127.0.0.1',
+    command: phase6 ? 'python -m uvicorn tests.e2e_server:app --app-dir ../Backend --host 127.0.0.1 --port 8001' : serveApi ? 'python -m uvicorn app.serve:app --app-dir ../Backend --host 127.0.0.1 --port 8000' : 'npm run dev -- --hostname 127.0.0.1',
     url: baseURL,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: phase6 ? false : !process.env.CI,
     timeout: 120000,
   },
 });

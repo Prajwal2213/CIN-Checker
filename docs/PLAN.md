@@ -14,11 +14,11 @@ The blueprint in `docs/Blueprint.md` defines the intended product. The user's in
 
 ## Gaps and decisions
 
-- The initial folder listing contained only the blueprint. `backend/.env` was present at the final setup check. Its contents were not inspected and the test key has not been confirmed. No provider calls were made in phase 1.
+- The initial folder listing contained only the blueprint. The FileSure test key was confirmed in phase 4 using the sandbox and listed sample records.
 - No NIC-2008 file was supplied. Decode the industry code as its five-digit value only.
 - The blueprint proposes making unknown state and class codes errors after an audit. The user's rule keeps correctly shaped unknown codes as warnings. Accepted codes, including OPC, remain accepted.
 - No data.gov.in key or audit dataset was supplied. The proposed master-data accuracy audit remains unperformed. The blueprint does not establish an authoritative MCA format specification.
 - The blueprint proposes a 24-hour lookup cache. The user approved omitting it.
 - The user approved the 1850 year floor and India Standard Time for the current year.
-- The approved four-line example is covered by `backend/tests/unit/test_samples.py` and should also be checked end to end.
-- Ordinary input and bulk limit tests remain planned. The user will need to perform security-focused checks of rate limiting, CSV formula escaping, CORS, identifier logging and frontend key exposure.
+- The approved four-line example passed unit, API and browser tests.
+- Ordinary input and bulk limits were tested. The user will need to perform security-focused checks of rate limiting, CSV formula escaping, CORS, identifier logging and frontend key exposure.
