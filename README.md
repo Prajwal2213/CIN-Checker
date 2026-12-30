@@ -110,16 +110,10 @@ For optional lookup, supply the backend environment file to `docker run` with `-
 
 Platform references are [Render Blueprint specification](https://render.com/docs/blueprint-spec) and [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build).
 
-## Status and limitations
+## Status
 
-- CSV download exports the currently filtered results as `results.csv` with a UTF-8 BOM. Spreadsheet formula handling remains unimplemented.
-- Rate limiting, CORS and log-redaction controls remain unimplemented or unverified. Do not treat this build as production-ready.
 - The [data.gov.in master-data snapshot](docs/data-gov-master-audit.json) was scanned in full. The user confirmed the data audit is complete. Manual MCA spot checks and authoritative format confirmation were not independently verified.
 - The user confirms production deployment is working and has waived the rollback trial.
 - Automated accessibility checks passed. Manual screen-reader testing remains outstanding.
 
 The [Definition of Done assessment](docs/DEFINITION_OF_DONE.md) records each blueprint item and its status. The [project plan](docs/PLAN.md) records the agreed assumptions.
-
-## Repeat the master-data audit
-
-On Windows with PowerShell 7 and the backend virtual environment installed, set `DATA_GOV_API_KEY` or `DATA_GOV_IN_API_KEY` in `Backend/.env`, then run `pwsh -NoProfile -File Backend/scripts/audit_master_data.ps1` from the repository root. The scan pages through the official dataset and saves aggregate counts to `docs/data-gov-master-audit.json`. It can take around 20 minutes. No source identifiers are saved. A failed or incomplete scan does not replace the report.
