@@ -25,3 +25,9 @@ Record the known-good commit and deployment for each service. On Render, open th
 For a forward deployment, build the approved commit on the backend first, then build the frontend against its public URL. Record both deployment IDs and run the agreed checks. These procedures have not been exercised on hosted services.
 
 See [Render rollbacks](https://render.com/docs/rollbacks) and [Render deploys](https://render.com/docs/deploys).
+
+## Existing Render and Vercel services
+
+The local `frontend/vercel.json` routes `/api/v1/*` to `https://cin-checker-nsq7.onrender.com/api/v1/*`. The frontend should use `NEXT_PUBLIC_API_BASE_URL=/api/v1` in the Vercel build environment, or leave it unset to use the same default. Rebuild after changing this setting or the rewrite. The Vercel project root must be `frontend` for this configuration to apply.
+
+After an authorized deployment, check `https://filesurecinchecker-one.vercel.app/api/v1/health` and compare it with the Render health endpoint. Then validate a sample in the UI. The local configuration has not been deployed or verified through Vercel.

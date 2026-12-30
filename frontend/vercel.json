@@ -3,5 +3,10 @@
   "installCommand": "npm ci --no-audit --no-fund",
   "buildCommand": "npm run build",
   "outputDirectory": "out",
-  "trailingSlash": true
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "https://cin-checker-nsq7.onrender.com/api/v1/:path*"
+    }
+  ]
 }
