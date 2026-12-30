@@ -37,3 +37,24 @@ test('opens methodology and privacy pages', async ({ page }) => {
   await nav.getByRole('link', { name: 'Privacy' }).click();
   await expect(page.getByRole('heading', { name: 'Privacy', exact: true })).toBeVisible();
 });
+
+test('downloads the currently filtered results as CSV', async ({ page }) => {
+  test.skip(process.env.PLAYWRIGHT_API_SERVER !== '1' && process.env.PLAYWRIGHT_PHASE6 !== '1', 'Requires the built frontend and API server.');
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Mixed list' }).click();
+  await page.getByRole('button', { name: 'Validate identifiers' }).click();
+  await expect(page.getByText('Showing 4 of 4 results')).toBeVisible();
+  await page.getByRole('button', { name: 'Invalid', exact: true }).click();
+  await expect(page.getByText('Showing 1 of 4 results')).toBeVisible();
+  const pendingDownload = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Download CSV' }).click();
+  const download = await pendingDownload;
+  expect(download.suggestedFilename()).toBe('results.csv');
+  const chunks = [];
+  for await (const chunk of await download.createReadStream()) chunks.push(chunk);
+  const bytes = Buffer.concat(chunks);
+  expect([...bytes.subarray(0, 3)]).toEqual([0xef, 0xbb, 0xbf]);
+  const csv = bytes.toString('utf8');
+  expect(csv).toContain('INVALID123');
+  expect(csv).not.toContain('L17110MH1973PLC019786');
+});

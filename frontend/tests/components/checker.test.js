@@ -2,8 +2,10 @@ import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import Checker from '../../components/Checker';
 import { fetchCompanyDetails, validateIdentifiers } from '../../lib/apiClient';
+import { downloadCsv } from '../../lib/csv';
 
 vi.mock('../../lib/apiClient', () => ({ validateIdentifiers: vi.fn(), fetchCompanyDetails: vi.fn() }));
+vi.mock('../../lib/csv', () => ({ downloadCsv: vi.fn() }));
 
 const cin = {
   line: 1, original: 'U12345MH2020PTC123456', normalized: 'U12345MH2020PTC123456', type: 'CIN', is_valid: true,
@@ -137,4 +139,14 @@ test('copies all results to the clipboard', async () => {
   await screen.findByText('Copied');
   expect(writeText).toHaveBeenCalledWith([cin.normalized, llpin.normalized, invalid.normalized].join('\n'));
   delete navigator.clipboard;
+});
+
+test('downloads only filtered results and disables download when none match', async () => {
+  await runBatch();
+  fireEvent.click(screen.getByRole('button', { name: 'Invalid' }));
+  const download = screen.getByRole('button', { name: 'Download CSV' });
+  fireEvent.click(download);
+  expect(downloadCsv).toHaveBeenCalledWith([invalid]);
+  fireEvent.change(screen.getByLabelText('Search results'), { target: { value: 'no match' } });
+  expect(download.disabled).toBe(true);
 });

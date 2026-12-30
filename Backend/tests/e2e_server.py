@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import httpx
+from fastapi.staticfiles import StaticFiles
 
 from app.serve import app
 from app.api import routes_lookup
@@ -30,3 +31,6 @@ def _provider():
 
 
 routes_lookup.get_provider = _provider
+
+_frontend = Path(__file__).resolve().parents[2] / "frontend" / "out"
+app.mount("/", StaticFiles(directory=_frontend, html=True), name="test-frontend")

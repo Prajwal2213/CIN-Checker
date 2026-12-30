@@ -3,6 +3,7 @@
 import { useValidation } from '../hooks/useValidation';
 import { filterResults } from '../lib/filters';
 import { resultText } from '../lib/clipboard';
+import { downloadCsv } from '../lib/csv';
 import IdentifierInput from './input/IdentifierInput';
 import SummaryBar from './results/SummaryBar';
 import FilterBar from './results/FilterBar';
@@ -26,7 +27,12 @@ export default function Checker() {
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div><h2 id="results-heading" className="text-2xl font-semibold tracking-tight">Results</h2>
           <p className="mt-1 text-sm text-slate-600">Format status and record lookup are shown separately.</p></div>
-        {state.summary && state.status !== 'loading' && <CopyButton text={state.results.map(resultText).join('\n')} label="Copy all" className={secondaryButton}/>}
+        {state.summary && state.status !== 'loading' && <div className="flex flex-wrap gap-2">
+          <CopyButton text={state.results.map(resultText).join('\n')} label="Copy all" className={secondaryButton}/>
+          <button type="button" className={secondaryButton} disabled={!visible.length} onClick={() => downloadCsv(visible)}>
+            Download CSV
+          </button>
+        </div>}
       </div>
       <div className="space-y-4">
         {state.status === 'error' && <FailureNotice error={state.error} retry={validate}/>}

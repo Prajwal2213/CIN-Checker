@@ -30,3 +30,16 @@ export function formatCsv(results) {
   const rows = results.map((result) => columns.map(([, read]) => read(result)));
   return '\uFEFF' + [header, ...rows].map((row) => row.map(quoteCell).join(',')).join('\r\n');
 }
+
+export function downloadCsv(results) {
+  if (!results.length) return;
+  const blob = new Blob([formatCsv(results)], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'results.csv';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 0);
+}
